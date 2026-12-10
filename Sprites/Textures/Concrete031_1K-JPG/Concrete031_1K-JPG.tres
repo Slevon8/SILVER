@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://4afrcmi53n1u"]
+
+[ext_resource type="Texture2D" uid="uid://njwifp0fa7iy" path="res://Sprites/Textures/Concrete031_1K-JPG/Concrete031_1K-JPG_AmbientOcclusion.jpg" id="AmbientOcclusion"]
+[ext_resource type="Texture2D" uid="uid://bq6sx1epqj3i0" path="res://Sprites/Textures/Concrete031_1K-JPG/Concrete031_1K-JPG_Color.jpg" id="Color"]
+[ext_resource type="Texture2D" uid="uid://v5u2osnrj18x" path="res://Sprites/Textures/Concrete031_1K-JPG/Concrete031_1K-JPG_Displacement.jpg" id="Displacement"]
+[ext_resource type="Texture2D" uid="uid://226r0yyaqtkm" path="res://Sprites/Textures/Concrete031_1K-JPG/Concrete031_1K-JPG_NormalGL.jpg" id="NormalGL"]
+[ext_resource type="Texture2D" uid="uid://jm2kf143l3m1" path="res://Sprites/Textures/Concrete031_1K-JPG/Concrete031_1K-JPG_Roughness.jpg" id="Roughness"]
+
+[resource]
+albedo_texture = ExtResource("Color")
+roughness_texture = ExtResource("Roughness")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_texture = ExtResource("NormalGL")
+ao_enabled = true
+ao_texture = ExtResource("AmbientOcclusion")
+ao_texture_channel = 4
+heightmap_enabled = true
+heightmap_scale = 1.0
+heightmap_texture = ExtResource("Displacement")
+uv1_triplanar = true

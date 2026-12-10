@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="1200" viewBox="0 0 8 16" fill="#fff">
+	<title>Flag of Bosnia and Herzegovina — vertical</title>
+	<path fill="#039" d="m0 0h8v16H0z"/>
+	<path fill="#fc0" d="m8 4.24v8H0z"/>
+	<path d="m8 2.9961-.5251.1706.3245-.4467-.3245-.4467L8 2.4439zm-8 7.4478.3246-.4467V10.5494l.5251.1706L.3246 10.8906V11.4428L0 10.9961z"/>
+	<path id="s" d="m7.8497 3.72-1.3748.4467.8497-1.1695v1.4456l-.8497-1.1695z"/>
+	<g id="t">
+		<use xlink:href="#s" x="-1" y="1"/>
+		<use xlink:href="#s" x="-2" y="2"/>
+		<use xlink:href="#s" x="-3" y="3"/>
+	</g>
+	<use xlink:href="#t" x="-3" y="3"/>
+</svg>

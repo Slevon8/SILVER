@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://5wkad6dmym6u"]
+
+[ext_resource type="Script" uid="uid://c677h0p2un7uv" path="res://Scripts/episode_1_intro_cutscene.gd" id="1_fobbg"]
+[ext_resource type="Texture2D" uid="uid://1h7jc4va0np1" path="res://Sprites/aidanfly.png" id="2_yux0g"]
+[ext_resource type="Texture2D" uid="uid://drw6gfnsktq5o" path="res://Sprites/Gaster/gaster.jpeg" id="3_yux0g"]
+
+[sub_resource type="Gradient" id="Gradient_bg7dl"]
+offsets = PackedFloat32Array(0.05421687, 0.9518072)
+colors = PackedColorArray(1, 1, 1, 1, 0.9518072, 0.9518072, 0.9518072, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_yf5fn"]
+gradient = SubResource("Gradient_bg7dl")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yux0g"]
+bg_color = Color(0, 0, 0, 0.54901963)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.54901963)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bg7dl"]
+bg_color = Color(0.5370113, 0.5370113, 0.5370113, 0.54901963)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.54901963)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4vaq3"]
+bg_color = Color(0.21230483, 0.21230483, 0.21230483, 0.54901963)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.54901963)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o6m08"]
+bg_color = Color(0, 0, 0, 0.54901963)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.54901963)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Episode_1_intro_cutscene" type="Node2D" unique_id=2110570937]
+script = ExtResource("1_fobbg")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=625982423]
+layer = -1
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1460286332]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Aidan_Fly" type="Sprite2D" parent="CanvasLayer" unique_id=866020221]
+visible = false
+position = Vector2(462, 346)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_yux0g")
+
+[node name="Gaster" type="Sprite2D" parent="CanvasLayer" unique_id=849246404]
+visible = false
+modulate = Color(1, 1, 1, 0.10980392)
+position = Vector2(570, 294)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("3_yux0g")
+
+[node name="Eye" type="TextureRect" parent="CanvasLayer/Gaster" unique_id=489283344]
+visible = false
+offset_left = -280.0
+offset_top = -246.66666
+offset_right = -260.0
+offset_bottom = -226.66666
+texture = SubResource("GradientTexture1D_yf5fn")
+expand_mode = 1
+
+[node name="Eye2" type="TextureRect" parent="CanvasLayer/Gaster" unique_id=351757187]
+visible = false
+offset_left = 273.3333
+offset_top = -246.66666
+offset_right = 293.3333
+offset_bottom = -226.66666
+texture = SubResource("GradientTexture1D_yf5fn")
+expand_mode = 1
+
+[node name="BenjoButton" type="Button" parent="CanvasLayer" unique_id=61111231]
+visible = false
+offset_left = 389.0
+offset_top = 250.0
+offset_right = 552.0
+offset_bottom = 309.0
+rotation = -0.04447174
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_yux0g")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_bg7dl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4vaq3")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o6m08")
+text = "BENJAMIN"
+
+[node name="AzizButton" type="Button" parent="CanvasLayer" unique_id=14326811]
+visible = false
+offset_left = 623.0
+offset_top = 219.0
+offset_right = 786.0
+offset_bottom = 278.0
+rotation = 0.0882966
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_yux0g")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_bg7dl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4vaq3")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o6m08")
+text = "AZIZ"
+
+[node name="AmarButton" type="Button" parent="CanvasLayer" unique_id=656309152]
+visible = false
+offset_left = 499.0
+offset_top = 341.0
+offset_right = 664.0
+offset_bottom = 401.0
+rotation = 0.053771727
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_yux0g")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_bg7dl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4vaq3")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_o6m08")
+text = "AMAR"
+
+[node name="ColorRect2" type="ColorRect" parent="CanvasLayer" unique_id=1676544277]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[connection signal="pressed" from="CanvasLayer/BenjoButton" to="." method="_on_benjo_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/AzizButton" to="." method="_on_benjo_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/AmarButton" to="." method="_on_benjo_button_pressed"]

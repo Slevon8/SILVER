@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://b7cbqqsmjfj4n"]
+
+[ext_resource type="PackedScene" uid="uid://b7bw0o01axd15" path="res://Scenes/player.tscn" id="1_4nwxk"]
+[ext_resource type="Material" uid="uid://ctxye15gqr7dy" path="res://Sprites/Textures/Grass005_1K-JPG/Grass005_1K-JPG.tres" id="2_yxlpw"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_cjf64"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_go701"]
+sky_material = SubResource("ProceduralSkyMaterial_cjf64")
+
+[sub_resource type="Environment" id="Environment_yvoxg"]
+background_mode = 2
+sky = SubResource("Sky_go701")
+
+[node name="ep_1_abandoned_house1" type="Node3D" unique_id=972411600]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1873742424]
+environment = SubResource("Environment_yvoxg")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=251546853]
+transform = Transform3D(-0.1683558, 0.41940013, -0.8920535, -0.29134858, 0.8433668, 0.4514958, 0.9416861, 0.33591038, -0.019794166, -0.76984406, 146.87834, -79.28713)
+shadow_enabled = true
+shadow_opacity = 0.56
+shadow_blur = 2.386
+
+[node name="Player" parent="." unique_id=1276569523 instance=ExtResource("1_4nwxk")]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 1.9334285, 0)
+
+[node name="CSG" type="Node3D" parent="." unique_id=79090380]
+transform = Transform3D(1, 0, 0, 2.2351742e-08, 1.0000001, 0, 1.4901161e-08, 0, 1.0000001, -3.8146973e-06, -1.5258789e-05, 1.5258789e-05)
+
+[node name="CSGBox3D1" type="CSGBox3D" parent="CSG" unique_id=1607086023]
+transform = Transform3D(-4.371139e-08, 0, -1, 1.8952362e-20, 1, 1.7763568e-15, 1, 0, -4.371139e-08, -0.40070304, 0.45698586, -16.999998)
+use_collision = true
+size = Vector3(47, 1, 17)
+material = ExtResource("2_yxlpw")
+
+[node name="Models" type="Node3D" parent="." unique_id=192320008]
+
+[node name="Trees" type="Node3D" parent="Models" unique_id=725648957]
