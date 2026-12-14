@@ -1,11 +1,224 @@
 [gd_scene format=3 uid="uid://b7bw0o01axd15"]
 
 [ext_resource type="Script" uid="uid://bdl6kvx5qf3l3" path="res://Scripts/player.gd" id="1_v0iea"]
+[ext_resource type="FontFile" uid="uid://3kv1cdld5sak" path="res://Fonts/VCR_OSD_MONO_1.001.ttf" id="2_cvnsp"]
+[ext_resource type="Texture2D" uid="uid://cu0d5gmdg5sdd" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_196.png" id="3_p1odr"]
+[ext_resource type="Texture2D" uid="uid://bn4ua24o1ni32" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_160.png" id="3_qpa8y"]
+[ext_resource type="Texture2D" uid="uid://bf04wnmhg50cb" path="res://Sprites/crosshair.png" id="3_sbwqj"]
+[ext_resource type="Texture2D" uid="uid://be5b3fii7x865" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_174.png" id="4_0gysh"]
+[ext_resource type="Texture2D" uid="uid://bmhhfd0aq2ht3" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_175.png" id="5_vfarp"]
+[ext_resource type="Texture2D" uid="uid://diuk81q67vne" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_176.png" id="6_y6uwr"]
+[ext_resource type="Texture2D" uid="uid://c1ukyfn8a5t24" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_177.png" id="7_83xs0"]
+[ext_resource type="Texture2D" uid="uid://b7ewk4x8mdrvj" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_178.png" id="8_ypfnu"]
+[ext_resource type="Texture2D" uid="uid://4ybovac15xfe" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_179.png" id="9_xuaoq"]
+[ext_resource type="Texture2D" uid="uid://b10ef2aup11ep" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_180.png" id="10_wohnl"]
+[ext_resource type="Texture2D" uid="uid://5ib4lalahr4v" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_181.png" id="11_36dho"]
+[ext_resource type="Texture2D" uid="uid://cdufde1akthi3" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_182.png" id="12_yh6i2"]
+[ext_resource type="Texture2D" uid="uid://dp6fdvgt04700" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_183.png" id="13_nv4vc"]
+[ext_resource type="Texture2D" uid="uid://dyobdcop7i27q" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_184.png" id="14_8gxox"]
+[ext_resource type="Texture2D" uid="uid://cnlwj3yx3rdii" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_185.png" id="15_11gg7"]
+[ext_resource type="Texture2D" uid="uid://c4ur4rdlhteqn" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_186.png" id="16_qpa8y"]
+[ext_resource type="Texture2D" uid="uid://bfulcibgnofe7" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_187.png" id="17_sbwqj"]
+[ext_resource type="Texture2D" uid="uid://nhph46qfbmum" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_188.png" id="18_xwi16"]
+[ext_resource type="Texture2D" uid="uid://cw3nfnsdbot1i" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_189.png" id="19_sweqm"]
+[ext_resource type="Texture2D" uid="uid://s1h8k81prmws" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_190.png" id="20_ph33w"]
+[ext_resource type="Texture2D" uid="uid://b5y0qd0nyiwcq" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_191.png" id="21_7ldla"]
+[ext_resource type="Texture2D" uid="uid://buxcmidofmoii" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_192.png" id="22_r7t2e"]
+[ext_resource type="Texture2D" uid="uid://7khmrmfe784j" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_193.png" id="23_nmr2m"]
+[ext_resource type="Texture2D" uid="uid://b6secqrpwq864" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_194.png" id="24_ax3m3"]
+[ext_resource type="Texture2D" uid="uid://kw4gbmc32ev3" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_195.png" id="25_3vlem"]
+[ext_resource type="Texture2D" uid="uid://dus7mwrpkv705" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_211.png" id="27_sbwqj"]
+[ext_resource type="Texture2D" uid="uid://bnsfl0xviqe1v" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_212.png" id="28_xwi16"]
+[ext_resource type="Texture2D" uid="uid://cq2ywfhr6q84s" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_213.png" id="29_sweqm"]
+[ext_resource type="Texture2D" uid="uid://b0rwnuo40hkjk" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_214.png" id="30_ph33w"]
+[ext_resource type="Texture2D" uid="uid://ctu6sjox4pei7" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_215.png" id="31_7ldla"]
+[ext_resource type="Texture2D" uid="uid://bfuek7rvqrl75" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_216.png" id="32_r7t2e"]
+[ext_resource type="Texture2D" uid="uid://bc1qn78rce1q7" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_217.png" id="33_nmr2m"]
+[ext_resource type="Texture2D" uid="uid://b2o5tklw3hmbt" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_218.png" id="34_ax3m3"]
+[ext_resource type="Texture2D" uid="uid://bot0nd50ens7u" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_219.png" id="35_3vlem"]
+[ext_resource type="Texture2D" uid="uid://bb5y1ttlgmdsa" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_220.png" id="36_8eeqe"]
+[ext_resource type="Texture2D" uid="uid://dh0i7ckpy4hux" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_221.png" id="37_5x828"]
+[ext_resource type="Texture2D" uid="uid://coy6rqos4etng" path="res://Sprites/Weapons/AGpistol-ezgif-split/AGpistol-png-frames/frame_222.png" id="38_c1k8q"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_yf5fn"]
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_f60y1"]
 points = PackedVector3Array(-0.12520654, -0.532801, -0.4805069, 0.022783129, 0.4760704, 0.49888408, 0.16971254, 0.5591441, 0.46417162, 0.23105091, -0.8035912, 0.32045516, 0.40741014, 0.651043, -0.24352328, -0.4827893, 0.59484255, 0.082213186, -0.3628679, -0.68231165, 0.2896967, 0.46904355, -0.65452886, -0.06627126, -0.12744367, 0.8427015, -0.33810276, -0.39343542, -0.6839421, -0.24471663, 0.43825462, 0.62330925, 0.20084947, 0.0841477, 0.977454, 0.11479468, -0.06820232, -0.9764576, -0.12927033, 0.20054972, -0.56312895, -0.4514544, -0.18552664, 0.59545326, -0.4534751, -0.27336287, 0.59226835, 0.40775412, -0.0069364863, -0.47682306, 0.49966025, 0.37582088, -0.5886136, 0.31695515, 0.111579016, 0.5630594, -0.48117727, -0.41725034, 0.5278656, -0.27049688, -0.48454633, -0.59697217, -0.06650971, -0.27974695, 0.90856135, 0.05333608, -0.25019687, -0.8807117, 0.20531891, 0.263647, -0.90277094, -0.1273943, 0.29336792, 0.8715263, -0.15719566, 0.3734115, -0.5263189, -0.32824618, 0.4996626, 0.47664148, -0.0068885577, 0.053105574, 0.8750009, 0.32470253, -0.15454252, -0.5908538, 0.4658794, -0.09727988, -0.7823577, -0.39818847, -0.3876489, -0.49817133, 0.31564978, -0.30067965, -0.58799505, -0.38890144)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cvnsp"]
+bg_color = Color(0.056291588, 0.056291603, 0.056291595, 0.42352942)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="Gradient" id="Gradient_v0iea"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(0.28561813, 0.09866773, 0.12137338, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_oqcer"]
+gradient = SubResource("Gradient_v0iea")
+width = 250
+height = 40
+fill_from = Vector2(0, 0.023076924)
+
+[sub_resource type="Gradient" id="Gradient_cvnsp"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(0.5652573, 0.23156843, 0.27114853, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_fp8s1"]
+gradient = SubResource("Gradient_cvnsp")
+width = 250
+height = 40
+fill_from = Vector2(0, 0.023076924)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xwi16"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_sbwqj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8eeqe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_qpa8y")
+}],
+"loop": 1,
+"name": &"empty",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_p1odr")
+}],
+"loop": 0,
+"name": &"pistol_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_0gysh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_vfarp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_y6uwr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_83xs0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ypfnu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xuaoq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_wohnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_36dho")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_yh6i2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_nv4vc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8gxox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_11gg7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_qpa8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_sbwqj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_xwi16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_sweqm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ph33w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_7ldla")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_r7t2e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_nmr2m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_ax3m3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_3vlem")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_p1odr")
+}],
+"loop": 0,
+"name": &"pistol_raise",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_sbwqj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_xwi16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_sweqm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_ph33w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_7ldla")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_r7t2e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_nmr2m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_ax3m3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_3vlem")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_8eeqe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_5x828")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_c1k8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_p1odr")
+}],
+"loop": 0,
+"name": &"pistol_shoot",
+"speed": 29.0
+}]
 
 [node name="Player" type="CharacterBody3D" unique_id=1276569523]
 transform = Transform3D(1.15, 0, 0, 0, 1.15, 0, 0, 0, 1.15, 0, 0, 0)
@@ -21,3 +234,73 @@ shape = SubResource("ConvexPolygonShape3D_f60y1")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.60803795, 0)
 
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=368675261]
+
+[node name="HitscanRayCast" type="RayCast3D" parent="Head/Camera3D" unique_id=1970765184]
+target_position = Vector3(0, 0, -200)
+collision_mask = 3
+
+[node name="HUD" type="CanvasLayer" parent="Head/Camera3D" unique_id=1563739212]
+
+[node name="MarginContainer" type="MarginContainer" parent="Head/Camera3D/HUD" unique_id=395210371]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -90.0
+offset_right = 300.0
+grow_vertical = 0
+
+[node name="Panel" type="Panel" parent="Head/Camera3D/HUD/MarginContainer" unique_id=638841247]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cvnsp")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Head/Camera3D/HUD/MarginContainer" unique_id=1426176856]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="HealthBar" type="TextureProgressBar" parent="Head/Camera3D/HUD/MarginContainer/VBoxContainer" unique_id=1065531955]
+unique_name_in_owner = true
+layout_mode = 2
+value = 100.0
+texture_under = SubResource("GradientTexture2D_oqcer")
+texture_progress = SubResource("GradientTexture2D_fp8s1")
+
+[node name="HealthLabel" type="Label" parent="Head/Camera3D/HUD/MarginContainer/VBoxContainer/HealthBar" unique_id=1162781933]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 6.0
+offset_top = -21.0
+offset_right = 59.0
+offset_bottom = 21.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 1
+theme_override_fonts/font = ExtResource("2_cvnsp")
+theme_override_font_sizes/font_size = 30
+text = "100"
+vertical_alignment = 1
+
+[node name="Crosshair" type="AnimatedSprite2D" parent="Head/Camera3D/HUD" unique_id=2068402903]
+position = Vector2(576, 324)
+scale = Vector2(0.1, 0.1)
+sprite_frames = SubResource("SpriteFrames_xwi16")
+
+[node name="Weapon" type="AnimatedSprite2D" parent="Head/Camera3D/HUD" unique_id=1596073109]
+unique_name_in_owner = true
+position = Vector2(617, 381.99997)
+scale = Vector2(0.55, 0.55)
+sprite_frames = SubResource("SpriteFrames_8eeqe")
+animation = &"empty"
+
+[node name="IFrameTimer" type="Timer" parent="." unique_id=246965023]
+wait_time = 1.5
+one_shot = true
+
+[node name="ShootDelayTimer" type="Timer" parent="." unique_id=1386266285]
+one_shot = true
+
+[connection signal="animation_finished" from="Head/Camera3D/HUD/Weapon" to="." method="_on_weapon_animation_finished"]

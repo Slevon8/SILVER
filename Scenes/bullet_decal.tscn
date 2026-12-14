@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://b5pbga6fjax6f"]
+
+[ext_resource type="Texture2D" uid="uid://dcv1pk51h276u" path="res://Sprites/bullet-hole-preview-1797190113009.png" id="1_fedit"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_tcy4f"]
+angle_min = 1.0728835e-05
+angle_max = 360.00003
+direction = Vector3(0, 1, 0)
+initial_velocity_min = 0.099999994
+initial_velocity_max = 1.0
+angular_velocity_min = -1.6093254e-05
+angular_velocity_max = 30.999983
+gravity = Vector3(0, -2, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iaq81"]
+albedo_color = Color(0.34901962, 0.34901962, 0.34901962, 1)
+billboard_mode = 3
+
+[sub_resource type="QuadMesh" id="QuadMesh_cawyy"]
+material = SubResource("StandardMaterial3D_iaq81")
+size = Vector2(0.04, 0.025)
+
+[node name="BulletDecal" type="Decal" unique_id=800562159]
+size = Vector3(0.086, 2, 0.046)
+texture_albedo = ExtResource("1_fedit")
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=675851295]
+emitting = false
+amount = 3
+lifetime = 0.43
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_tcy4f")
+draw_pass_1 = SubResource("QuadMesh_cawyy")

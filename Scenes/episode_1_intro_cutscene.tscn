@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://5wkad6dmym6u"]
 
-[ext_resource type="Script" uid="uid://c677h0p2un7uv" path="res://Scripts/episode_1_intro_cutscene.gd" id="1_fobbg"]
+[ext_resource type="Script" uid="uid://c677h0p2un7uv" path="res://Scripts/Levels/episode_1_intro_cutscene.gd" id="1_fobbg"]
 [ext_resource type="Texture2D" uid="uid://1h7jc4va0np1" path="res://Sprites/aidanfly.png" id="2_yux0g"]
 [ext_resource type="Texture2D" uid="uid://drw6gfnsktq5o" path="res://Sprites/Gaster/gaster.jpeg" id="3_yux0g"]
 
