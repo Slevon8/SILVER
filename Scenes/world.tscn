@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://b054jj54uebt3"]
 
+[ext_resource type="Script" uid="uid://dyo51s6v05eat" path="res://Scripts/Levels/world.gd" id="1_8j60k"]
 [ext_resource type="PackedScene" uid="uid://b7bw0o01axd15" path="res://Scenes/player.tscn" id="1_a02cp"]
+[ext_resource type="Script" uid="uid://csi3n2uivir13" path="res://Scripts/damage_area.gd" id="2_go701"]
+[ext_resource type="Script" uid="uid://c3j1aut3ybj5n" path="res://Scripts/heal_area.gd" id="3_5a7ea"]
+[ext_resource type="Texture2D" uid="uid://il3tco57h8qg" path="res://icon.svg" id="5_fo5ed"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a02cp"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -24,7 +28,21 @@ albedo_color = Color(0.37797013, 9.765729e-05, 0.37816957, 1)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5a7ea"]
 albedo_color = Color(0.012709412, 0.06616748, 0.03519338, 1)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_a02cp"]
+size = Vector3(1, 3, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8j60k"]
+transparency = 1
+albedo_color = Color(0.78039217, 0, 0.18039216, 0.24705882)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o06y3"]
+transparency = 1
+albedo_color = Color(0.31835425, 0.47155166, 0, 0.24705882)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_fo5ed"]
+
 [node name="World" type="Node3D" unique_id=678349253]
+script = ExtResource("1_8j60k")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=369258533]
 environment = SubResource("Environment_5a7ea")
@@ -32,6 +50,9 @@ environment = SubResource("Environment_5a7ea")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=793267397]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
+
+[node name="Player" parent="." unique_id=1276569523 instance=ExtResource("1_a02cp")]
+transform = Transform3D(1, -1.4901161e-08, -1.4901161e-08, -1.4901161e-08, 1, -2.9802322e-08, -1.4901161e-08, 0, 1, -1.4901161e-08, 0.852434, 2.9802322e-08)
 
 [node name="CSG" type="Node3D" parent="." unique_id=1140237030]
 
@@ -65,5 +86,62 @@ use_collision = true
 size = Vector3(2, 1.1414795, 2)
 material = SubResource("StandardMaterial3D_5a7ea")
 
-[node name="Player" parent="." unique_id=1276569523 instance=ExtResource("1_a02cp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8524339, 0)
+[node name="DamageArea" type="Area3D" parent="." unique_id=1065100632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.477333, -0.12402344, 0)
+script = ExtResource("2_go701")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DamageArea" unique_id=419018727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_a02cp")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="DamageArea" unique_id=1733589660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+size = Vector3(1, 3, 1)
+material = SubResource("StandardMaterial3D_8j60k")
+
+[node name="DamageLabel" type="Label3D" parent="DamageArea" unique_id=1874677751]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 2.8047585, 0)
+billboard = 2
+text = "Damage"
+outline_size = 0
+
+[node name="HealArea" type="Area3D" parent="." unique_id=2033820890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.477, 0, -3)
+script = ExtResource("3_5a7ea")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HealArea" unique_id=1333783576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.876, 0)
+shape = SubResource("BoxShape3D_a02cp")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="HealArea" unique_id=1276252755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.876, 0)
+size = Vector3(1, 3, 1)
+material = SubResource("StandardMaterial3D_o06y3")
+
+[node name="HealLabel" type="Label3D" parent="HealArea" unique_id=4775888]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 2.681, 0)
+billboard = 2
+text = "Heal"
+outline_size = 0
+
+[node name="PistolPickup" type="Area3D" parent="." unique_id=1559462517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.477, 0.37597656, 7.059802)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PistolPickup" unique_id=270474534]
+shape = SubResource("SphereShape3D_fo5ed")
+
+[node name="Sprite3D" type="Sprite3D" parent="PistolPickup" unique_id=1905048889]
+billboard = 2
+texture = ExtResource("5_fo5ed")
+
+[node name="GunPickupLabel" type="Label3D" parent="PistolPickup" unique_id=1910061052]
+transform = Transform3D(-0.27097768, 0, 0.9625856, 0, 1, 0, -0.9625856, 0, -0.27097768, 0, 0.87748206, 0)
+billboard = 2
+text = "Gun Pickup"
+outline_size = 0
+
+[connection signal="body_entered" from="DamageArea" to="DamageArea" method="_on_body_entered"]
+[connection signal="body_exited" from="DamageArea" to="DamageArea" method="_on_body_exited"]
+[connection signal="body_entered" from="HealArea" to="HealArea" method="_on_body_entered"]
+[connection signal="body_exited" from="HealArea" to="HealArea" method="_on_body_exited"]
+[connection signal="body_entered" from="PistolPickup" to="." method="_on_pistol_pickup_body_entered"]
